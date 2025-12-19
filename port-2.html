@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kamlesssssssh | Animator & Content Creator</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Poppins:wght@400;500&family=Roboto&display=swap" rel="stylesheet">
+<style>
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(135deg, #f7f7f7, #e0e0e0);
+  color: #222;
+  transition: background 0.5s, color 0.5s;
+  text-align: center;
+}
+
+/* --- Header --- */
+header {
+  padding: 40px 20px;
+  background: linear-gradient(120deg, #ffdde1, #ee9ca7);
+  color: #111;
+}
+header img {
+  width: 180px; height: 180px;
+  border-radius: 50%; border: 4px solid #fff;
+  object-fit: cover;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  transition: transform 0.3s;
+}
+header img:hover { transform: rotate(-5deg) scale(1.05); }
+header h1 { font-family: 'Montserrat', sans-serif; font-size: 3rem; margin: 10px 0 0 0; }
+header h2 { font-family: 'Poppins', sans-serif; font-size: 1.1rem; color: #333; margin: 6px 0 12px 0; }
+header p { font-size: 1.1rem; font-weight: 500; color: #111; }
+.mode-toggle {
+  margin-top: 15px;
+  background: #fff; border: none; padding: 10px 14px;
+  border-radius: 6px; cursor: pointer; font-weight: 600;
+  transition: background 0.3s;
+}
+.mode-toggle:hover { background: #ff6f91; color: #fff; }
+
+/* --- Sections --- */
+section { padding: 40px 20px; max-width: 800px; margin: 40px auto; text-align: center; }
+section h2 { font-family: 'Montserrat', sans-serif; font-size: 2rem; margin-bottom: 20px; border-bottom: 2px solid #eee; padding-bottom: 8px; display: inline-block; }
+
+/* --- About Me --- */
+.about-me { background: #fff3e0; padding: 25px 20px; border-radius: 12px; margin-bottom: 30px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+.about-me p { line-height: 1.6; }
+
+/* --- Project Cards --- */
+.project {
+  background-color: #fff; padding: 20px; border-radius: 12px; margin-bottom: 25px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+  display: inline-block;
+  text-align: left;
+  max-width: 100%;
+}
+.project:hover { transform: translateY(-5px); box-shadow: 0 8px 25px rgba(0,0,0,0.15); }
+.project img { max-width: 100%; border-radius: 10px; margin-top: 12px; }
+.tag { display: inline-block; background: #eee; padding: 4px 10px; margin-right: 6px; font-size: 12px; border-radius: 4px; }
+a.button {
+  display: inline-block; margin-top: 10px; padding: 8px 16px;
+  background-color: #ee9ca7; color: #fff; border-radius: 6px; font-weight: 500;
+  transition: background 0.3s;
+}
+a.button:hover { background-color: #ff6f91; }
+
+/* --- Writing Samples --- */
+.writing-sample {
+  background-color: #fff; padding: 20px; border-radius: 12px; margin-bottom: 25px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  display: inline-block;
+  text-align: left;
+  max-width: 100%;
+}
+.writing-sample h3 { font-family: 'Poppins', sans-serif; cursor: pointer; color: #ee9ca7; margin-bottom: 6px; }
+.writing-content { display: none; margin-top: 10px; line-height: 1.5; }
+
+/* --- Footer --- */
+footer { padding: 30px 20px; text-align: center; background: #222; color: #fff; margin-top: 50px; border-top: 4px solid #ee9ca7; }
+footer a { color: #ff6f91; font-weight: 500; margin: 0 8px; }
+
+/* --- Dark Mode --- */
+body.dark-mode { background: #111; color: #eee; }
+body.dark-mode header { background: linear-gradient(120deg, #444, #111); color: #fff; }
+body.dark-mode .about-me { background: #222; color: #eee; box-shadow: 0 4px 20px rgba(255,255,255,0.05); }
+body.dark-mode .project, body.dark-mode .writing-sample { background: #222; color: #eee; box-shadow: 0 4px 20px rgba(255,255,255,0.05); }
+body.dark-mode .tag { background: #444; color: #eee; }
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <img src="Gemini_Generated_Image_z3f2wz3f2wz3f2wz.png" alt="Kamlesssssssh">
+  <div class="hero-text">
+    <h1>Kamlesssssssh</h1>
+    <h2>kamlesh kale</h2>
+    <p>Comic & Short-Form Creator | Animator | Social Media Content</p>
+  </div>
+  <button class="mode-toggle" onclick="toggleMode()">🌙 Dark/Light</button>
+</header>
+
+<!-- About Me -->
+<section>
+  <h2>About Me</h2>
+  <div class="about-me">
+    <p>Hi! I’m Kamlesssssssh (kamlesh kale) — by day, I survive IT spreadsheets, meetings, and deadlines. By night, I create comics, 2D animations, reels, and stories that make people laugh, cry, or go “so relatable!” 😂</p>
+    <p>Using my IT precision mixed with creative chaos, I craft funny, emotional, and savage stories: from midnight superheroes to savage puppets. I’m now taking the leap from IT into <strong>full-time content creation</strong>.</p>
+  </div>
+</section>
+
+<!-- Projects -->
+<section>
+  <h2>Projects & Animations</h2>
+  <div class="project">
+    <h3>Dashman: The Midnight Saver</h3>
+    <span class="tag">Panel Comic</span><span class="tag">English</span><span class="tag">Motivation · Slice of Life</span>
+    <p>Ordinary IT professional secretly becomes a hero at midnight, blending slice-of-life storytelling with motivation and courage in quiet moments.</p>
+    <a class="button" href="Dashman_Kamlesh_Kale.pdf" target="_blank">View PDF 🦸‍♂️</a>
+    <img src="Gemini_Generated_Image_8x0jbm8x0jbm8x0j.png" alt="Dashman Comic Cover">
+  </div>
+  <div class="project">
+    <h3>Struggles of Being INTROVERT</h3>
+    <span class="tag">YouTube</span><span class="tag">5:22 min</span><span class="tag">Hindi</span><span class="tag">Funny</span>
+    <p>Short storytelling animation showing the humorous struggles of being an introvert. All characters and animation done from scratch.</p>
+    <a class="button" href="https://youtu.be/pt8_tHlKvjM" target="_blank">Watch on YouTube 🍿</a>
+  </div>
+  <div class="project">
+    <h3>Santaclaus</h3>
+    <span class="tag">Instagram</span><span class="tag">15 sec</span><span class="tag">Song-based / Funny</span>
+    <p>Christmas reel for Instagram challenge, went viral with 5.7M views and 440K likes. 🎄😂</p>
+    <a class="button" href="https://www.instagram.com/reel/CmF3BUWAm27/?igsh=MW1zNGN1dmFrdXZraQ%3D%3D" target="_blank">Watch Reel</a>
+  </div>
+</section>
+
+<!-- Writing Samples -->
+<section>
+  <h2>Writing Samples</h2>
+
+  <div class="writing-sample">
+    <h3 onclick="toggleContent('sample1')">1️⃣ Office Ke Chakkar</h3>
+    <div class="writing-content" id="sample1">
+      <p>काम पर जाना है या बिस्तर में सोते रहना है? हर वर्किंग अडल्ट की जिंदगी में यही सवाल रोज़ उठता है। <strong>Office Ke Chakkar</strong> दिखाता है उन मज़ेदार पलो को, जब मीटिंग्स, बिन मतलब की emails और कॉफी ब्रेक्स आपकी ज़िंदगी की सबसे बड़ी रोमांचक घटनाएँ बन जाती हैं।</p>
+      <p><strong>एपिसोड 1:</strong> बॉस की मीटिंग शुरू होने से 5 मिनट पहले panic mode! कोई laptop open नहीं, कोई report तैयार नहीं, और किसी ने तो lunch अभी तक नहीं खाया।</p>
+      <p><strong>एपिसोड 2:</strong> Coffee break में secretly memes share करना और काम के fake updates देना। Office politics और छोटे-छोटे mistakes अचानक chaos में बदल जाते हैं।</p>
+      <p><strong>एपिसोड 3:</strong> अंत में, पता चलता है कि boss भी वही struggle कर रहा था। हंसी, sarcasm, और relatable moments का perfect combo!</p>
+    </div>
+  </div>
+
+  <div class="writing-sample">
+    <h3 onclick="toggleContent('sample2')">2️⃣ Parental WhatsApp Group</h3>
+    <div class="writing-content" id="sample2">
+      <p><strong>Parental WhatsApp Group</strong> दिखाता है माता-पिता की group में chaos। Meme भेजो या emoji इस्तेमाल करो — हर दिन एक नया mini drama।</p>
+      <p><strong>एपिसोड 1:</strong> माँ ने morning greetings भेजी, पिता ने 3-line lecture, और वो emoji जो कभी-कभी मतलब ही नहीं समझ आते।</p>
+      <p><strong>एपिसोड 2:</strong> Parents को GIF और sticker का मतलब समझाना, और secretly laugh करना। हर message में hidden comedy और relatable family vibes।</p>
+      <p><strong>एपिसोड 3:</strong> Subtle roast of each other, sarcastic comments, और वो funny moments जब आप सोचते हो—“Bas! अब और नहीं!”</p>
+    </div>
+  </div>
+
+  <div class="writing-sample">
+    <h3 onclick="toggleContent('sample3')">3️⃣ Gym Ya Sofa?</h3>
+    <div class="writing-content" id="sample3">
+      <p>Fitness journey या procrastination struggle? <strong>Gym Ya Sofa?</strong> आपकी जर्नी दिखाता है।</p>
+      <p><strong>Scene 1:</strong> “आज से gym जाऊंगा!” कहते हुए alarm set करना, और 5 मिनट में snooze button दबा देना।</p>
+      <p><strong>Scene 2:</strong> Sofa calling louder than gym motivation। Snacks, shows, और memes के बीच का internal fight मज़ेदार है।</p>
+      <p><strong>Scene 3:</strong> छोटे-छोटे victories—10 push-ups या 5-minute walk—भी hero moment लगते हैं। Relatable और funny, लेकिन audience को हंसी और empathy दोनों मिलती हैं।</p>
+    </div>
+  </div>
+
+  <div class="writing-sample">
+    <h3 onclick="toggleContent('sample4')">4️⃣ Roommates Ki Kahani</h3>
+    <div class="writing-content" id="sample4">
+      <p>Fridge empty, WiFi slow, और roommate ने last slice of pizza खा लिया—<strong>Roommates Ki Kahani</strong> यहीं शुरू होती है।</p>
+      <p><strong>Scene 1:</strong> Roommate की weird habits, जैसे toothpaste उल्टा रखना या midnight snacks चोरी करना।</p>
+      <p><strong>Scene 2:</strong> Shared space conflicts—TV remote, bathroom schedule, या fridge politics।</p>
+      <p><strong>Scene 3:</strong> Chaos के बीच funny dialogues और sarcastic banter, जो हर roommate relationship को relatable बनाता है।</p>
+      <p><strong>Scene 4:</strong> End में surprising camaraderie—भले ही conflicts हों, but friendship strong रहती है।</p>
+    </div>
+  </div>
+
+  <div class="writing-sample">
+    <h3 onclick="toggleContent('sample5')">5️⃣ Puppet Ki Zabaan</h3>
+    <div class="writing-content" id="sample5">
+      <p><strong>Puppet Ki Zabaan</strong> में आपका savage puppet मालिक के उल्टे जवाब देता है और मज़ेदार chaos पैदा करता है।</p>
+      <p><strong>Scene 1:</strong> Puppet asks questions, owner gives boring answers, और puppet sarcastic, savage reply देता है। Audience हँसी से लोटपोट।</p>
+      <p><strong>Scene 2:</strong> Public interactions—puppet ने shopping mall में comment कर दिया, owner embarrassed, audience entertained।</p>
+      <p><strong>Scene 3:</strong> Short punchy episodes, witty one-liners, और chaotic but hilarious storytelling।</p>
+      <p><strong>Scene 4:</strong> Every episode leaves a funny moral, sometimes savage advice, जो याद रह जाता है।</p>
+    </div>
+  </div>
+
+</section>
+
+<!-- Contact -->
+<section>
+  <h2>Contact Me</h2>
+  <p>Phone: <a href="tel:+91844684443">+91 844684443</a></p>
+  <p>Email: <a href="mailto:kalekamlesh65@gmail.com">kalekamlesh65@gmail.com</a></p>
+  <p>Instagram: <a href="https://instagram.com/yeardownyt" target="_blank">@yeardownyt</a></p>
+  <p>YouTube: <a href="https://youtube.com/@yeardown@2521" target="_blank">yeardown@2521</a></p>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>Email me before I get too famous! 😎</p>
+</footer>
+
+<script>
+function toggleMode(){document.body.classList.toggle('dark-mode');}
+function toggleContent(id){
+  const el=document.getElementById(id);
+  el.style.display = el.style.display==='block'?'none':'block';
+}
+</script>
+
+</body>
+</html>
